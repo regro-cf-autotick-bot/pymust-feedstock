@@ -1,13 +1,13 @@
 {% set name = "pymust" %}
-{% set version = "0.1.9" %}
+{% set version = "0.1.10" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pymust-{{ version }}.tar.gz
-  sha256: ae13377d59eb4c89fa384723c289a8edac81b1c00d0965ba1bc070e28e949ce3
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pymust-{{ version }}.tar.gz
+  sha256: f7be690c13442bd49d4da18e3ad7145ecb7586b792b1b2519b11c558c16400aa
 
 build:
   noarch: python
